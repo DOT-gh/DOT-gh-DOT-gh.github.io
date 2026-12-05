@@ -2,6 +2,7 @@
 
 > **Live Platform:** [dot-kit.app](https://dot-kit.app) | **License:** MIT | **Research:** 3x IEEE Published | **MIPRO Invitee**
 
+<img width="1680" height="920" alt="Снимок экрана 2026-12-05 в 11 39 59" src="https://github.com/user-attachments/assets/b3e3c1c5-4735-42f0-b2f7-7ba3fce40490" />
 
 **Edu_Survival_Kit** is an open-source, ultra-lightweight, **offline-first adaptive learning platform** designed to keep school education running smoothly during blackouts, war, and unstable internet connectivity in Ukraine.
 
