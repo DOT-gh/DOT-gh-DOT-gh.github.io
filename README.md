@@ -23,18 +23,7 @@
 
 ## Розробка
 
-```bash
-npm install
-npm run dev
-```
-
-Відкрийте [http://localhost:3000](http://localhost:3000) у браузері.
-
-## Деплой
-
-Проект автоматично деплоїться на GitHub Pages при push у `main` гілку.
-
-Доступний за адресою: [https://dotkit.me](https://dotkit.me)
+Доступний за адресою: https://www.dot-kit.app/dashboard
 
 ## Ліцензія
 
