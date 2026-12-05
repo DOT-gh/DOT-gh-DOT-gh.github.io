@@ -1,10 +1,10 @@
 # Edu_Survival_Kit (Dot Kit)
 
-[![Live Demo](https://shields.io)](https://dot-kit.app)
-[![License: MIT](https://shields.io)](LICENSE)
-[![IEEE Published](https://shields.io)]()
+> **Live Platform:** [dot-kit.app](https://dot-kit.app) | **License:** MIT | **Research:** 3x IEEE Published | **MIPRO Invitee**
+
 
 **Edu_Survival_Kit** is an open-source, ultra-lightweight, **offline-first adaptive learning platform** designed to keep school education running smoothly during blackouts, war, and unstable internet connectivity in Ukraine.
+
 
 Built to run completely in the browser without an internet connection (optimized even for low-end and legacy devices) and seamlessly sync progress with the teacher's dashboard once connectivity returns.
 
