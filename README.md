@@ -1,30 +1,52 @@
-# Edu Survival Kit
+# Edu_Survival_Kit (Dot Kit)
 
-Навчальна платформа для курсової роботи з офлайн режимом роботи та AI асистентом.
+[![Live Demo](https://shields.io)](https://dot-kit.app)
+[![License: MIT](https://shields.io)](LICENSE)
+[![IEEE Published](https://shields.io)]()
 
-## Особливості
+**Edu_Survival_Kit** is an open-source, ultra-lightweight, **offline-first adaptive learning platform** designed to keep school education running smoothly during blackouts, war, and unstable internet connectivity in Ukraine.
 
-- 🌑 **OLED темна тема** - економія батареї на OLED екранах
-- 📴 **Офлайн режим** - робота без інтернету
-- 🤖 **AI тьютор** - локальний асистент для допомоги з кодом
-- 💻 **Редактор коду** - з підсвіткою синтаксису
-- 📊 **Дашборд** - відстеження прогресу навчання
-- ✅ **Система завдань** - практичні вправи з автоматичною перевіркою
-- ❄️ **Новорічна атмосфера** - святковий дизайн у грудні
+Built to run completely in the browser without an internet connection (optimized even for low-end and legacy devices) and seamlessly sync progress with the teacher's dashboard once connectivity returns.
 
-## Технології
+---
 
-- Next.js 14 (App Router)
-- React 18
-- TypeScript
-- Tailwind CSS
-- shadcn/ui
-- Radix UI
+## Core Architecture & Features
 
-## Розробка
+* **True Offline-First Engine:** Powered by custom Service Workers (`sw.js`) and local caching. Students can close the browser, reboot their device, and continue studying, coding, and taking tests with zero internet access.
+* **Two-Phase Adaptive Learning:**
+  * *Phase 1:* Standard classroom workflow for baseline assessment.
+  * *Phase 2:* AI-driven personalization where tasks, hints (across 6 adaptive AI complexity tiers), and explanations are dynamically tailored to each student.
+* **AI Cognitive & Skill Profiling:** Analyzes learning patterns and general intelligence ($g$-factor) metrics to build an interactive **Knowledge Graph** (skill tree) and private encrypted AI tutor chats, generating actionable insights for students, parents, and educators.
+* **Built-in Coding & Anti-Cheating:** Integrated code execution environment alongside client-side code obfuscation to prevent answer scraping.
+* **Gamified Progression:** Replaces rigid grading with XP, streaks, hidden achievements, unlockable mini-games tied to homework completion, and automated AI rubric conversion for teachers.
 
-Доступний за адресою: https://www.dot-kit.app/dashboard
+---
 
-## Ліцензія
+## Tech Stack
 
-MIT
+* **Framework:** Next.js 14 (App Router), React 18, TypeScript
+* **Styling & UI:** Tailwind CSS, shadcn/ui, Radix UI (OLED Dark Theme for battery saving)
+* **Offline & Storage:** Custom Service Workers, LocalStorage / IndexedDB sync
+
+---
+
+## Real-World Impact & Academic Recognition
+
+* **Live School Deployment:** Actively used by real school classes in Ukraine to maintain uninterrupted education during power and network outages.
+* **Competitions:** 1st Place winner in **4 national Ukrainian competitions** and participant in **2 international conferences**.
+* **Publications:** Backed by **3 peer-reviewed IEEE publications** covering offline-first EdTech architecture and AI-driven cognitive profiling.
+* **International Recognition:** Officially invited to present across **3 tracks at MIPRO** (Croatia).
+
+---
+
+## Roadmap (Grok Integration)
+
+* Asynchronous **Grok API** pipeline for automated generation and validation of curriculum-aligned task variations packed into static offline bundles.
+* **Grok Build** integration for scaling cross-subject modules and real-time AI classroom assistance.
+
+---
+
+## Live Access & License
+
+* **Platform:** [https://dot-kit.app](https://dot-kit.app)
+* **License:** MIT
