@@ -39,11 +39,10 @@ Built to run completely in the browser without an internet connection (optimized
 * **International Recognition:** Officially invited to present across **3 tracks at MIPRO** (Croatia).
 
 ---
+## Roadmap (Autonomous AI Architecture)
 
-## Roadmap (Grok Integration)
-
-* Asynchronous **Grok API** pipeline for automated generation and validation of curriculum-aligned task variations packed into static offline bundles.
-* **Grok Build** integration for scaling cross-subject modules and real-time AI classroom assistance.
+* **From Manual Work to Autonomous AI Agents:** Currently, class exercises are crafted manually. The next milestone is building a self-sustaining AI agent pipeline that automatically generates, validates, and adapts task variations into lightweight static offline bundles.
+* **AI-Assisted Engineering:** Leveraging advanced AI coding assistants to scale multi-subject modules, local sync engines, and automated grading tools.
 
 ---
 
